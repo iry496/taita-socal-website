@@ -223,6 +223,11 @@
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
   .about-grid p{margin-top:22px;color:var(--muted);font-size:15.5px}
   .about-grid p strong{color:var(--ink);font-weight:700}
+  .about-mission{margin-top:26px;scroll-margin-top:96px}
+  .about-mission h3{color:var(--ink);font-size:18px}
+  .about-mission ul{margin-top:8px;padding-inline-start:20px;color:var(--muted);font-size:15.5px}
+  .about-mission li + li{margin-top:8px}
+  .about-mission li::marker{color:var(--green)}
   .facts{
     margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);
     border-top:1px solid var(--line);
@@ -517,6 +522,14 @@
     <div class="reveal">
       <p data-i18n="aboutP1">台美產業科技協會（TAITA）長期促進台灣與美國在產業、科技與投資上的合作。<strong>南加州分會承續這個使命</strong>，立足於大洛杉磯、橘郡與聖地牙哥——這裡有全美最深厚的台美社群，也有航太、半導體、生技醫療、娛樂科技與先進製造的完整聚落。</p>
       <p data-i18n="aboutP2">TAITA SoCal 由在地會員籌組、<strong>獨立運作與治理</strong>；同時與矽谷（TAITA-SV）、美東（TAITA-EC）等姊妹分會保持交流，共同壯大跨太平洋的產業網絡。</p>
+      <div class="about-mission" id="mission">
+        <h3 data-i18n="missionTitle">我們的宗旨</h3>
+        <ul>
+          <li data-i18n="missionIndustry">促進台灣與南加州在產業、科學與科技領域的交流與合作。</li>
+          <li data-i18n="missionBusiness">協助兩地企業、創業者與投資人拓展市場、探索投資機會並建立合作關係。</li>
+          <li data-i18n="missionExchange">推動兩地大專院校、研究機構與在地社群的學術與文化交流，促進學生、研究人員與專業人才的互訪與合作。</li>
+        </ul>
+      </div>
       <div class="facts">
         <div class="fact"><div class="k en">STATUS</div><div class="v" data-i18n="statusValue">2026 籌備啟動</div></div>
         <div class="fact"><div class="k en">REGION</div><div class="v">LA · OC · SD</div></div>
@@ -731,6 +744,10 @@
       aboutTitle: '2003 年，TAITA 在矽谷搭起台美科技產業的橋。現在，我們把橋的另一端，架在南加州。',
       aboutP1: '台美產業科技協會（TAITA）長期促進台灣與美國在產業、科技與投資上的合作。<strong>南加州分會承續這個使命</strong>，立足於大洛杉磯、橘郡與聖地牙哥——這裡有全美最深厚的台美社群，也有航太、半導體、生技醫療、娛樂科技與先進製造的完整聚落。',
       aboutP2: 'TAITA SoCal 由在地會員籌組、<strong>獨立運作與治理</strong>；同時與矽谷（TAITA-SV）、美東（TAITA-EC）等姊妹分會保持交流，共同壯大跨太平洋的產業網絡。',
+      missionTitle: '我們的宗旨',
+      missionIndustry: '促進台灣與南加州在產業、科學與科技領域的交流與合作。',
+      missionBusiness: '協助兩地企業、創業者與投資人拓展市場、探索投資機會並建立合作關係。',
+      missionExchange: '推動兩地大專院校、研究機構與在地社群的學術與文化交流，促進學生、研究人員與專業人才的互訪與合作。',
       statusValue: '2026 籌備啟動', sisterValue: '矽谷 · 美東 · 亞利桑那',
       focusEyebrow: '焦點工作 — WHAT WE DO', focusTitle: '我們在做的事',
       seminarTitle: '每月產業講座', seminarText: '從晶片到細胞治療，邀請兩地業界領袖分享第一線的技術與市場觀點。',
@@ -772,6 +789,10 @@
       aboutTitle: 'TAITA built a bridge between Taiwan and Silicon Valley in 2003. Now that bridge is reaching Southern California.',
       aboutP1: 'The Taiwanese American Industrial Technology Association (TAITA) advances collaboration between Taiwan and the United States in industry, technology, and investment. <strong>TAITA SoCal carries that mission forward</strong> across Greater Los Angeles, Orange County, and San Diego—home to a thriving Taiwanese American community and world-class clusters in aerospace, semiconductors, biotech, entertainment technology, and advanced manufacturing.',
       aboutP2: 'TAITA SoCal is organized by local members with <strong>independent operations and governance</strong>. We also collaborate with sister chapters in Silicon Valley (TAITA-SV) and the East Coast (TAITA-EC) to strengthen a shared trans-Pacific industry network.',
+      missionTitle: 'Our Mission',
+      missionIndustry: 'Foster exchange and collaboration between Taiwan and Southern California in industry, science, and technology.',
+      missionBusiness: 'Help businesses, entrepreneurs, and investors on both sides reach new markets, explore investment opportunities, and build partnerships.',
+      missionExchange: 'Promote academic and cultural exchange among universities, research institutions, and local communities, and encourage reciprocal visits and collaboration among students, researchers, and professionals.',
       statusValue: 'Launching in 2026', sisterValue: 'Silicon Valley · East Coast · Arizona',
       focusEyebrow: 'WHAT WE DO', focusTitle: 'How we build connections',
       seminarTitle: 'Monthly Industry Seminars', seminarText: 'From chips to cell therapy, industry leaders from both sides of the Pacific share frontline technology and market insights.',
