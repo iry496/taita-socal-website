@@ -221,6 +221,7 @@
 
   /* About */
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .about-landscape{display:block;width:100%;height:auto;margin:clamp(20px,3vw,42px) auto 0;mix-blend-mode:multiply;mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 88%,transparent)}
   .about-grid p{margin-top:22px;color:var(--muted);font-size:15.5px}
   .about-grid p strong{color:var(--ink);font-weight:700}
   .about-mission{margin-top:26px;scroll-margin-top:96px}
@@ -406,6 +407,7 @@
   }
   @media (max-width: 860px){
     .about-grid{grid-template-columns:1fr;gap:28px}
+    .about-landscape{max-width:480px;margin-top:20px}
     .cards{grid-template-columns:1fr}
     .foot-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
     .nav-zh{display:none}
@@ -518,6 +520,7 @@
     <div class="reveal">
       <div class="sec-eyebrow" data-i18n="aboutEyebrow">關於 — ABOUT</div>
       <h2 class="display" data-i18n="aboutTitle">2003 年，TAITA 在矽谷搭起台美科技產業的橋。現在，我們把橋的另一端，架在南加州。</h2>
+      <img class="about-landscape" src="/assets/taipei-los-angeles.webp" width="1080" height="720" alt="" loading="lazy" decoding="async">
     </div>
     <div class="reveal">
       <p data-i18n="aboutP1">台美產業科技協會（TAITA）長期促進台灣與美國在產業、科技與投資上的合作。<strong>南加州分會承續這個使命</strong>，立足於大洛杉磯、橘郡與聖地牙哥——這裡有全美最深厚的台美社群，也有航太、半導體、生技醫療、娛樂科技與先進製造的完整聚落。</p>
