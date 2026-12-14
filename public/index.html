@@ -230,7 +230,7 @@
   .about-mission li + li{margin-top:8px}
   .about-mission li::marker{color:var(--green)}
   .facts{
-    margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);
+    margin-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
     border-top:1px solid var(--line);
   }
   .fact{padding:20px 18px 0;border-left:1px solid var(--line)}
@@ -249,6 +249,10 @@
   .officer summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
   .officer-role{font-size:.9rem;font-weight:700;color:var(--green-deep)}
   .officer h3{margin:3px 0;font-size:1.45rem}
+  .officer h4{margin-top:20px;font-size:1rem}
+  .officer-education{padding-inline-start:1.25em;margin-top:6px;color:var(--muted)}
+  .officer-education li::marker{color:var(--green)}
+  .officer-links{display:flex;flex-wrap:wrap;column-gap:24px}
   .officer a{display:inline-block;margin-top:12px;color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
   .officer a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
@@ -550,7 +554,6 @@
         </ul>
       </div>
       <div class="facts">
-        <div class="fact"><div class="k en">STATUS</div><div class="v" data-i18n="statusValue">2026 籌備啟動</div></div>
         <div class="fact"><div class="k en">REGION</div><div class="v">LA · OC · SD</div></div>
         <div class="fact"><div class="k en" data-i18n="sisterChaptersTitle">姊妹分會</div><div class="v" data-i18n="sisterValue">矽谷 · 美東 · 亞利桑那（籌備中）</div></div>
       </div>
@@ -580,7 +583,22 @@
     <article class="officer" id="vice-president-jack-lai" aria-labelledby="jack-lai-name">
       <div class="officer-role" data-i18n="vicePresidentRole">副會長</div>
       <h3 id="jack-lai-name" data-i18n="jackName">Yen-Ting “Jack” Lai 博士</h3>
-      <p data-i18n="jackBio">Jack Lai 是 N-MER LLC 創辦人兼顧問，擁有加州大學洛杉磯分校（UCLA）生物工程博士學位。他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，後來在 Moderna 擔任副總監，帶領團隊運用結構生物學開發疫苗。</p>
+      <p data-i18n="jackBio">Yen-Ting “Jack” Lai 博士是生物工程師，也是 N-MER LLC 創辦人兼顧問，負責領導 N-MER Therapeutics。他結合結構生物學與電腦輔助設計，研究如何運用蛋白質開發疫苗、藥物與新型生醫材料。</p>
+      <p data-i18n="jackModerna">在 Moderna 擔任副總監期間，他組建並帶領抗原設計團隊，利用蛋白質的三維結構進行疫苗研發。他也爭取經費，建立公司的冷凍電子顯微鏡與 X 光晶體學設施。團隊支援的四項疫苗計畫後來進入臨床開發階段，分別針對 EB 病毒（EBV）、單純疱疹病毒（HSV）、水痘帶狀疱疹病毒（VZV）及巨細胞病毒（CMV）。</p>
+      <p data-i18n="jackNIH">在加入 Moderna 之前，他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，從事 HIV 疫苗抗原與抗體的工程設計。他也解析了 HIV 藥物 fostemsavir 與作用標的結合時的結構。這項研究為團隊與百時美施貴寶（Bristol Myers Squibb）合作開發效力更高的第二代藥物類似物提供了依據。</p>
+      <p data-i18n="jackResearch">他曾在加州大學洛杉磯分校（UCLA）及亞利桑那州立大學從事博士後研究，探討如何設計可自行組裝成籠狀結構的蛋白質，成果發表於《Science》與《Nature Chemistry》。他已發表 30 篇以上同儕審查論文，h 指數為 24，並獲得兩項美國專利，另有其他專利申請案。</p>
+      <h4 data-i18n="jackEducation">學歷</h4>
+      <ul class="officer-education">
+        <li data-i18n="jackDegreeUCLA">加州大學洛杉磯分校（UCLA）｜生物工程博士（PhD）</li>
+        <li data-i18n="jackDegreeBoston">波士頓學院（Boston College）｜金融學碩士（MS）</li>
+        <li data-i18n="jackDegreeTsingHua">國立清華大學｜結構生物學碩士（MS）</li>
+        <li data-i18n="jackDegreeChalmers">瑞典查爾摩斯理工大學（Chalmers University of Technology）｜生物資訊學工程碩士（MSE）</li>
+      </ul>
+      <div class="officer-links">
+        <a href="https://nmertx.com/cv.pdf" data-i18n="jackCV">完整履歷（PDF）</a>
+        <a href="https://scholar.google.com/citations?user=IX8JYNEAAAAJ&amp;hl=en" data-i18n="jackScholar">Google Scholar 學術著作</a>
+        <a href="mailto:jack.lai@nmertx.com" data-i18n="jackEmail">聯絡 Jack Lai</a>
+      </div>
     </article>
   </div>
 </section>
@@ -795,7 +813,18 @@
       leadershipTitle: '領導團隊',
       vicePresidentRole: "副會長",
       jackName: "Yen-Ting “Jack” Lai 博士",
-      jackBio: "Jack Lai 是 N-MER LLC 創辦人兼顧問，擁有加州大學洛杉磯分校（UCLA）生物工程博士學位。他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，後來在 Moderna 擔任副總監，帶領團隊運用結構生物學開發疫苗。",
+      jackBio: "Yen-Ting “Jack” Lai 博士是生物工程師，也是 N-MER LLC 創辦人兼顧問，負責領導 N-MER Therapeutics。他結合結構生物學與電腦輔助設計，研究如何運用蛋白質開發疫苗、藥物與新型生醫材料。",
+      jackModerna: "在 Moderna 擔任副總監期間，他組建並帶領抗原設計團隊，利用蛋白質的三維結構進行疫苗研發。他也爭取經費，建立公司的冷凍電子顯微鏡與 X 光晶體學設施。團隊支援的四項疫苗計畫後來進入臨床開發階段，分別針對 EB 病毒（EBV）、單純疱疹病毒（HSV）、水痘帶狀疱疹病毒（VZV）及巨細胞病毒（CMV）。",
+      jackNIH: "在加入 Moderna 之前，他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，從事 HIV 疫苗抗原與抗體的工程設計。他也解析了 HIV 藥物 fostemsavir 與作用標的結合時的結構。這項研究為團隊與百時美施貴寶（Bristol Myers Squibb）合作開發效力更高的第二代藥物類似物提供了依據。",
+      jackResearch: "他曾在加州大學洛杉磯分校（UCLA）及亞利桑那州立大學從事博士後研究，探討如何設計可自行組裝成籠狀結構的蛋白質，成果發表於《Science》與《Nature Chemistry》。他已發表 30 篇以上同儕審查論文，h 指數為 24，並獲得兩項美國專利，另有其他專利申請案。",
+      jackEducation: "學歷",
+      jackDegreeUCLA: "加州大學洛杉磯分校（UCLA）｜生物工程博士（PhD）",
+      jackDegreeBoston: "波士頓學院（Boston College）｜金融學碩士（MS）",
+      jackDegreeTsingHua: "國立清華大學｜結構生物學碩士（MS）",
+      jackDegreeChalmers: "瑞典查爾摩斯理工大學（Chalmers University of Technology）｜生物資訊學工程碩士（MSE）",
+      jackCV: "完整履歷（PDF）",
+      jackScholar: "Google Scholar 學術著作",
+      jackEmail: "聯絡 Jack Lai",
       presidentRole: '會長',
       presidentName: '張雅軒 Iris Yang',
       presidentBio: "張雅軒自 2012 年起任教於加州州立大學洛杉磯分校，教授數學、統計與資訊系統，課程涵蓋資訊安全與風險管理。她擁有哈佛大學資料科學碩士學位，目前在普渡大學攻讀科技博士。她也是 Traustia 創辦人，關注醫療及其他產業如何運用人工智慧，並在導入新技術時管理資料安全與營運風險。",
@@ -811,7 +840,7 @@
       missionBusiness: '<strong>商務合作與市場拓展</strong><br>協助兩地企業、創業者與投資人拓展市場、探索投資機會並建立合作關係。',
       missionExchange: '<strong>學術合作與文化交流</strong><br>推動兩地大專院校、研究機構與在地社群的學術與文化交流，促進學生、研究人員與專業人才的互訪與合作。',
       missionImpact: '<strong>創新應用與社區服務</strong><br>鼓勵會員運用科技與專業知識，與在地社群合作，回應社區需求。',
-      statusValue: '2026 籌備啟動', sisterValue: '矽谷 · 美東 · 亞利桑那（籌備中）',
+      sisterValue: '矽谷 · 美東 · 亞利桑那（籌備中）',
       focusEyebrow: '焦點工作 — WHAT WE DO', focusTitle: '我們在做的事',
       seminarTitle: '每月產業講座', seminarText: '從晶片到細胞治療，邀請兩地業界領袖分享第一線的技術與市場觀點。',
       conferenceTitle: '年度大會', conferenceText: '一年一度，匯聚產業、學研與創投，促成跨太平洋的實質合作。',
@@ -856,7 +885,18 @@
       leadershipTitle: 'Leadership Team',
       vicePresidentRole: "Vice President",
       jackName: "Yen-Ting “Jack” Lai, PhD",
-      jackBio: "Jack Lai is the founder of N-MER LLC, where he works as a consultant. He earned his PhD in bioengineering at UCLA. He led research projects at the NIH Vaccine Research Center before joining Moderna, where he served as an associate director and led a team that used structural biology to develop vaccines.",
+      jackBio: "Yen-Ting “Jack” Lai is a bioengineer who leads N-MER Therapeutics as founder and consultant at N-MER LLC. He uses structural biology and computational design to develop proteins for vaccines, medicines, and new biomaterials.",
+      jackModerna: "As an associate director at Moderna, Lai built and led a team that designed vaccine antigens using their three-dimensional structures. He secured funding and established the company’s facility for cryo-electron microscopy and X-ray crystallography. His team supported four vaccine programs that advanced to clinical development, targeting Epstein–Barr virus (EBV), herpes simplex virus (HSV), varicella-zoster virus (VZV), and cytomegalovirus (CMV).",
+      jackNIH: "Earlier, as a project lead at the Vaccine Research Center of the U.S. National Institutes of Health (NIH), Lai engineered HIV vaccine antigens and antibodies. He determined the structure of the HIV drug fostemsavir in complex with its target. That work informed a collaboration with Bristol Myers Squibb to develop a more potent second-generation analog.",
+      jackResearch: "During his postdoctoral research at UCLA and Arizona State University, Lai studied how to design proteins that assemble into cages. His findings appeared in <em>Science</em> and <em>Nature Chemistry</em>. He has published 30 or more peer-reviewed papers, has an h-index of 24, and holds two U.S. patents, with additional patent applications filed.",
+      jackEducation: "Education",
+      jackDegreeUCLA: "PhD in Bioengineering, University of California, Los Angeles (UCLA)",
+      jackDegreeBoston: "MS in Finance, Boston College",
+      jackDegreeTsingHua: "MS in Structural Biology, National Tsing Hua University",
+      jackDegreeChalmers: "MSE in Bioinformatics, Chalmers University of Technology",
+      jackCV: "Full CV (PDF)",
+      jackScholar: "Publications on Google Scholar",
+      jackEmail: "Email Jack Lai",
       presidentRole: 'President',
       presidentName: 'Iris Yang',
       presidentBio: "Since 2012, Iris Yang has taught mathematics, statistics, and information systems at California State University, Los Angeles. Her courses include information security and risk management. She earned a Master of Liberal Arts in Data Science from Harvard University and is pursuing a Doctor of Technology degree at Purdue University. She is also the founder of Traustia. Her professional interests include how organizations in healthcare and other industries adopt AI and manage the cybersecurity and operational risks that come with it.",
@@ -872,7 +912,7 @@
       missionBusiness: '<strong>Business Partnerships &amp; Market Development</strong><br>Help businesses, entrepreneurs, and investors on both sides reach new markets, explore investment opportunities, and build partnerships.',
       missionExchange: '<strong>Academic Collaboration &amp; Cultural Exchange</strong><br>Promote academic and cultural exchange among universities, research institutions, and local communities, and encourage reciprocal visits and collaboration among students, researchers, and professionals.',
       missionImpact: '<strong>Applied Innovation &amp; Community Service</strong><br>Encourage members to use technology and share their expertise with local communities to address community needs.',
-      statusValue: 'Launching in 2026', sisterValue: 'Silicon Valley · East Coast · Arizona (forming)',
+      sisterValue: 'Silicon Valley · East Coast · Arizona (forming)',
       focusEyebrow: 'WHAT WE DO', focusTitle: 'How we build connections',
       seminarTitle: 'Monthly Industry Seminars', seminarText: 'From chips to cell therapy, industry leaders from both sides of the Pacific share frontline technology and market insights.',
       conferenceTitle: 'Annual Conference', conferenceText: 'Our signature gathering brings together industry, academia, research, and venture capital to turn conversations into trans-Pacific collaboration.',
