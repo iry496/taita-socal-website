@@ -238,6 +238,17 @@
   .fact .k{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#8B9787}
   .fact .v{margin-top:6px;font-weight:700;font-size:15px;color:var(--ink)}
 
+  .leadership{padding-top:0}
+  .leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .leadership p{margin-top:14px;color:var(--muted);font-size:1rem}
+  .officer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:16px 0 0;list-style:none}
+  .officer-list li{border-top:1px solid var(--line);padding-top:6px;color:var(--ink-soft)}
+  .officer{border-inline-start:3px solid var(--green);padding-inline-start:24px}
+  .officer-role{font-size:.9rem;font-weight:700;color:var(--green-deep)}
+  .officer h3{margin:3px 0;font-size:1.45rem}
+  .officer a{display:inline-block;margin-top:12px;color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
+  .officer a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
   /* Focus cards */
   .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:48px}
   .card{
@@ -406,7 +417,7 @@
     .nav-links{gap:12px}
   }
   @media (max-width: 860px){
-    .about-grid{grid-template-columns:1fr;gap:28px}
+    .about-grid,.leadership-grid{grid-template-columns:1fr;gap:28px}
     .about-landscape{max-width:480px;margin-top:20px}
     .cards{grid-template-columns:1fr}
     .foot-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
@@ -446,6 +457,7 @@
     <div class="nav-zh" data-i18n="orgShort">南加州台美產業科技協會</div>
     <div class="nav-links">
       <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#leadership" class="nav-page" data-i18n="navTeam">團隊</a>
       <a href="#focus" data-i18n="navFocus">焦點工作</a>
       <a href="#events" data-i18n="navEvents">活動</a>
       <a href="/gallery.html" class="nav-page" data-i18n="navGallery">活動相簿</a>
@@ -454,7 +466,7 @@
       <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English" aria-pressed="false">
         <span id="langEn">EN</span><span class="lang-divider" aria-hidden="true">/</span><span id="langZh" class="active">中文</span>
       </button>
-      <a href="/join/" class="btn btn-green" data-i18n="foundingMember">成為創始會員</a>
+      <a href="/join/" class="btn btn-green" data-i18n="becomeMember">成為會員</a>
     </div>
   </div>
 </nav>
@@ -468,7 +480,7 @@
     <p class="lead" data-i18n="heroLead">我們把 TAITA 二十多年來連結台灣與美國科技產業的橋樑，延伸到南加州。從航太、半導體到生技與娛樂科技——這裡是下一段旅程的起點。</p>
     <p class="lead-en en" data-i18n="heroTagline">Bridging Taiwan and Southern California — industry, technology, and the people who build both.</p>
     <div class="hero-cta">
-      <a href="/join/" class="btn btn-green" data-i18n="foundingMember">成為創始會員</a>
+      <a href="/join/" class="btn btn-green" data-i18n="becomeMember">成為會員</a>
       <a href="#about" class="btn btn-ink" data-i18n="meetTaita">認識 TAITA</a>
     </div>
     <div class="hero-meta">LOS ANGELES — ORANGE COUNTY — SAN DIEGO · EST. 2026</div>
@@ -543,6 +555,27 @@
   </div>
 </section>
 
+<!-- ============ LEADERSHIP ============ -->
+<section id="leadership" class="section leadership" aria-labelledby="leadership-title">
+  <div class="leadership-grid">
+    <div>
+      <h2 id="leadership-title" class="display" data-i18n="leadershipTitle">領導團隊</h2>
+      <ul class="officer-list">
+        <li data-i18n="teamPresidents">會長 1 位</li>
+        <li data-i18n="teamVicePresidents">副會長 2 位</li>
+        <li data-i18n="teamSecretaries">秘書長 1 位</li>
+        <li data-i18n="teamTreasurers">財務長 1 位</li>
+      </ul>
+    </div>
+    <article class="officer">
+      <div class="officer-role" data-i18n="presidentRole">會長</div>
+      <h3 data-i18n="presidentName">張雅軒 Iris Yang</h3>
+      <p data-i18n="presidentBio">張雅軒在洛杉磯加州州立大學教授數學與資訊系統。她關注台灣與南加州的大學和企業如何透過學術交流與技術合作建立長期夥伴關係。</p>
+      <a href="mailto:president@taitasocal.org">president@taitasocal.org</a>
+    </article>
+  </div>
+</section>
+
 <!-- ============ FOCUS ============ -->
 <section id="focus" class="section focus-section">
   <div class="reveal">
@@ -592,8 +625,8 @@
 <section id="join" class="section join">
   <div class="reveal">
     <div class="sec-eyebrow" data-i18n="joinEyebrow">入會 — JOIN US</div>
-    <h2 class="display" data-i18n="foundingMember">成為創始會員</h2>
-    <p data-i18n="joinText">只要你在南加州從事科技或產業相關工作——工程師、研究員、創業者、投資人、學生——都歡迎加入。創始會員將一起參與分會章程、理事會與第一年活動的規劃。</p>
+    <h2 class="display" data-i18n="becomeMember">成為會員</h2>
+    <p data-i18n="joinText">只要你在南加州從事科技或產業相關工作——工程師、研究員、創業者、投資人、學生——都歡迎加入。</p>
     <div class="join-cta">
       <a class="btn btn-green" href="/join/" data-i18n="joinButton">我要加入</a>
       <button class="btn btn-ink contact-trigger" type="button" data-contact="sponsorship" data-i18n="sponsorButton">企業贊助合作</button>
@@ -666,6 +699,7 @@
       <h4>SITE</h4>
       <ul>
         <li><a href="#about" data-i18n="footerAbout">關於我們</a></li>
+        <li><a href="#leadership" data-i18n="leadershipTitle">領導團隊</a></li>
         <li><a href="#focus" data-i18n="navFocus">焦點工作</a></li>
         <li><a href="#events" data-i18n="navEvents">活動</a></li>
         <li><a href="/gallery.html" data-i18n="navGallery">活動相簿</a></li>
@@ -739,7 +773,7 @@
       emblemAria: 'TAITA SoCal 會徽',
       orgShort: '南加州台美產業科技協會',
       navAbout: '關於', navFocus: '焦點工作', navEvents: '活動', navGallery: '活動相簿', navNews: '最新消息', navContact: '聯絡',
-      foundingMember: '成為創始會員', meetTaita: '認識 TAITA',
+      becomeMember: '成為會員', meetTaita: '認識 TAITA',
       heroTitle: '南加州<br>台美產業科技協會',
       heroLead: '我們把 TAITA 二十多年來連結台灣與美國科技產業的橋樑，延伸到南加州。從航太、半導體到生技與娛樂科技——這裡是下一段旅程的起點。',
       heroTagline: 'Bridging Taiwan and Southern California — industry, technology, and the people who build both.',
@@ -748,6 +782,15 @@
       aboutTitle: '2003 年，TAITA 在矽谷搭起台美科技產業的橋。現在，我們把橋的另一端，架在南加州。',
       aboutP1: '台美產業科技協會（TAITA）長期促進台灣與美國在產業、科技與投資上的合作。<strong>南加州分會承續這個使命</strong>，立足於大洛杉磯、橘郡與聖地牙哥——這裡有全美最深厚的台美社群，也有航太、半導體、生技醫療、娛樂科技與先進製造的完整聚落。',
       aboutP2: 'TAITA SoCal 由在地會員籌組、<strong>獨立運作與治理</strong>；同時與矽谷（TAITA-SV）、美東（TAITA-EC）等姊妹分會保持交流，共同壯大跨太平洋的產業網絡。亞利桑那分會（TAITA-Arizona）目前也在籌備中。',
+      navTeam: '團隊',
+      leadershipTitle: '領導團隊',
+      teamPresidents: '會長 1 位',
+      teamVicePresidents: '副會長 2 位',
+      teamSecretaries: '秘書長 1 位',
+      teamTreasurers: '財務長 1 位',
+      presidentRole: '會長',
+      presidentName: '張雅軒 Iris Yang',
+      presidentBio: '張雅軒在洛杉磯加州州立大學教授數學與資訊系統。她關注台灣與南加州的大學和企業如何透過學術交流與技術合作建立長期夥伴關係。',
       missionTitle: '我們的宗旨',
       missionIndustry: '<strong>產業交流與科技合作</strong><br>促進台灣與南加州在產業、科學與科技領域的交流與合作。',
       missionBusiness: '<strong>商務合作與市場拓展</strong><br>協助兩地企業、創業者與投資人拓展市場、探索投資機會並建立合作關係。',
@@ -762,7 +805,7 @@
       eventsEyebrow: '活動 — EVENTS', eventsTitle: '成立大會，即將啟程。',
       eventsText: '我們正在籌備 TAITA SoCal 成立大會與第一場產業論壇。留下聯絡資料，第一時間收到時間與地點。',
       eventsChip: '2026 秋季 · 大洛杉磯地區 · 詳情待公布', notifyButton: '加入通知名單',
-      joinEyebrow: '入會 — JOIN US', joinText: '只要你在南加州從事科技或產業相關工作——工程師、研究員、創業者、投資人、學生——都歡迎加入。創始會員將一起參與分會章程、理事會與第一年活動的規劃。',
+      joinEyebrow: '入會 — JOIN US', joinText: '只要你在南加州從事科技或產業相關工作——工程師、研究員、創業者、投資人、學生——都歡迎加入。',
       joinButton: '我要加入', sponsorButton: '企業贊助合作',
       contactEyebrow: '留言給我們', contactTitle: '聯絡 TAITA SoCal', closeDialogAria: '關閉留言視窗',
       contactIntro: '填寫下面的表單，我們會盡快回覆。',
@@ -785,7 +828,7 @@
       emblemAria: 'TAITA SoCal emblem',
       orgShort: 'TAITA Southern California',
       navAbout: 'About', navFocus: 'What We Do', navEvents: 'Events', navGallery: 'Gallery', navNews: 'News', navContact: 'Contact',
-      foundingMember: 'Become a Founding Member', meetTaita: 'Meet TAITA',
+      becomeMember: 'Become a Member', meetTaita: 'Meet TAITA',
       heroTitle: 'TAITA<br>Southern California',
       heroLead: 'For more than two decades, TAITA has connected Taiwan and the United States through technology and industry. We are extending that bridge to Southern California—from aerospace and semiconductors to biotech and entertainment technology.',
       heroTagline: 'Bridging Taiwan and Southern California — industry, technology, and the people who build both.',
@@ -794,6 +837,15 @@
       aboutTitle: 'TAITA built a bridge between Taiwan and Silicon Valley in 2003. Now that bridge is reaching Southern California.',
       aboutP1: 'The Taiwanese American Industrial Technology Association (TAITA) advances collaboration between Taiwan and the United States in industry, technology, and investment. <strong>TAITA SoCal carries that mission forward</strong> across Greater Los Angeles, Orange County, and San Diego—home to a thriving Taiwanese American community and world-class clusters in aerospace, semiconductors, biotech, entertainment technology, and advanced manufacturing.',
       aboutP2: 'TAITA SoCal is organized by local members with <strong>independent operations and governance</strong>. We also collaborate with sister chapters in Silicon Valley (TAITA-SV) and the East Coast (TAITA-EC) to strengthen a shared trans-Pacific industry network. A new chapter, TAITA-Arizona, is taking shape in Arizona.',
+      navTeam: 'Team',
+      leadershipTitle: 'Leadership Team',
+      teamPresidents: '1 President',
+      teamVicePresidents: '2 Vice Presidents',
+      teamSecretaries: '1 Secretary-General',
+      teamTreasurers: '1 Treasurer',
+      presidentRole: 'President',
+      presidentName: 'Iris Yang',
+      presidentBio: 'Iris Yang teaches mathematics and information systems at California State University, Los Angeles. Her interests include connecting universities and businesses in Taiwan and Southern California through academic exchanges and technology partnerships.',
       missionTitle: 'Our Mission',
       missionIndustry: '<strong>Industry Networking &amp; Technology Collaboration</strong><br>Foster exchange and collaboration between Taiwan and Southern California in industry, science, and technology.',
       missionBusiness: '<strong>Business Partnerships &amp; Market Development</strong><br>Help businesses, entrepreneurs, and investors on both sides reach new markets, explore investment opportunities, and build partnerships.',
@@ -808,7 +860,7 @@
       eventsEyebrow: 'EVENTS', eventsTitle: 'Our launch event is taking flight.',
       eventsText: 'We are preparing the TAITA SoCal launch celebration and our first industry forum. Leave your contact information to be the first to receive the date and location.',
       eventsChip: 'FALL 2026 · GREATER LOS ANGELES · DETAILS TO COME', notifyButton: 'Get Event Updates',
-      joinEyebrow: 'JOIN US', joinText: 'If you work or study in technology or industry in Southern California—as an engineer, researcher, founder, investor, or student—you are welcome here. Founding members will help shape our bylaws, board, and first year of programming.',
+      joinEyebrow: 'JOIN US', joinText: 'If you work or study in technology or industry in Southern California—as an engineer, researcher, founder, investor, or student—you are welcome here.',
       joinButton: 'I Want to Join', sponsorButton: 'Corporate Sponsorship',
       contactEyebrow: 'SEND US A MESSAGE', contactTitle: 'Contact TAITA SoCal', closeDialogAria: 'Close message window',
       contactIntro: 'Complete the form below and we will reply as soon as we can.',
