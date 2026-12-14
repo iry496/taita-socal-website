@@ -239,10 +239,9 @@
   .fact .v{margin-top:6px;font-weight:700;font-size:15px;color:var(--ink)}
 
   .leadership{padding-top:0}
-  .leadership-grid{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+  .leadership-profiles{max-width:52rem;margin-inline:auto}
+  .leadership-profiles > .officer{margin-top:clamp(24px,4vw,44px)}
   .leadership p{margin-top:14px;color:var(--muted);font-size:1rem}
-  .officer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:16px 0 0;list-style:none}
-  .officer-list li{border-top:1px solid var(--line);padding-top:6px;color:var(--ink-soft)}
   .officer{border-inline-start:3px solid var(--green);padding-inline-start:24px}
   .officer{scroll-margin-top:80px}
   .officer details{margin-top:16px;padding:10px 0;border-block:1px solid var(--line)}
@@ -421,7 +420,7 @@
     .nav-links{gap:12px}
   }
   @media (max-width: 860px){
-    .about-grid,.leadership-grid{grid-template-columns:1fr;gap:28px}
+    .about-grid{grid-template-columns:1fr;gap:28px}
     .about-landscape{max-width:480px;margin-top:20px}
     .cards{grid-template-columns:1fr}
     .foot-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
@@ -561,16 +560,8 @@
 
 <!-- ============ LEADERSHIP ============ -->
 <section id="leadership" class="section leadership" aria-labelledby="leadership-title">
-  <div class="leadership-grid">
-    <div>
-      <h2 id="leadership-title" class="display" data-i18n="leadershipTitle">領導團隊</h2>
-      <ul class="officer-list">
-        <li data-i18n="teamPresidents">會長 1 位</li>
-        <li data-i18n="teamVicePresidents">副會長 2 位</li>
-        <li data-i18n="teamSecretaries">秘書長 1 位</li>
-        <li data-i18n="teamTreasurers">財務長 1 位</li>
-      </ul>
-    </div>
+  <div class="leadership-profiles">
+    <h2 id="leadership-title" class="display" data-i18n="leadershipTitle">領導團隊</h2>
     <article class="officer" id="president">
       <div class="officer-role" data-i18n="presidentRole">會長</div>
       <h3 data-i18n="presidentName">張雅軒 Iris Yang</h3>
@@ -585,6 +576,11 @@
       </details>
       <p data-i18n="presidentVision">身為 TAITA SoCal 會長，張雅軒希望串聯台灣與南加州的大學，以及兩地的科技、生醫與製造業夥伴。她期待協會能協助有意拓展市場的企業找到在地夥伴，也讓研究人員與工程師從企業在產品開發或製程上遇到的問題出發，共同設計試驗、驗證可行的解法。她尤其希望兩地學生能從計畫初期就加入團隊，在學界與業界導師的指導下參與研究、提出建議，並把成果帶回最初提出問題的企業，作為下一步改進的依據。</p>
       <a href="mailto:president@taitasocal.org">president@taitasocal.org</a>
+    </article>
+    <article class="officer" id="vice-president-jack-lai" aria-labelledby="jack-lai-name">
+      <div class="officer-role" data-i18n="vicePresidentRole">副會長</div>
+      <h3 id="jack-lai-name" data-i18n="jackName">Yen-Ting “Jack” Lai 博士</h3>
+      <p data-i18n="jackBio">Jack Lai 是 N-MER LLC 創辦人兼顧問，擁有加州大學洛杉磯分校（UCLA）生物工程博士學位。他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，後來在 Moderna 擔任副總監，帶領團隊運用結構生物學開發疫苗。</p>
     </article>
   </div>
 </section>
@@ -797,10 +793,9 @@
       aboutP2: 'TAITA SoCal 由在地會員籌組、<strong>獨立運作與治理</strong>；同時與矽谷（TAITA-SV）、美東（TAITA-EC）等姊妹分會保持交流，共同壯大跨太平洋的產業網絡。亞利桑那分會（TAITA-Arizona）目前也在籌備中。',
       navTeam: '團隊',
       leadershipTitle: '領導團隊',
-      teamPresidents: '會長 1 位',
-      teamVicePresidents: '副會長 2 位',
-      teamSecretaries: '秘書長 1 位',
-      teamTreasurers: '財務長 1 位',
+      vicePresidentRole: "副會長",
+      jackName: "Yen-Ting “Jack” Lai 博士",
+      jackBio: "Jack Lai 是 N-MER LLC 創辦人兼顧問，擁有加州大學洛杉磯分校（UCLA）生物工程博士學位。他曾在美國國家衛生研究院（NIH）疫苗研究中心帶領研究計畫，後來在 Moderna 擔任副總監，帶領團隊運用結構生物學開發疫苗。",
       presidentRole: '會長',
       presidentName: '張雅軒 Iris Yang',
       presidentBio: "張雅軒自 2012 年起任教於加州州立大學洛杉磯分校，教授數學、統計與資訊系統，課程涵蓋資訊安全與風險管理。她擁有哈佛大學資料科學碩士學位，目前在普渡大學攻讀科技博士。她也是 Traustia 創辦人，關注醫療及其他產業如何運用人工智慧，並在導入新技術時管理資料安全與營運風險。",
@@ -859,10 +854,9 @@
       aboutP2: 'TAITA SoCal is organized by local members with <strong>independent operations and governance</strong>. We also collaborate with sister chapters in Silicon Valley (TAITA-SV) and the East Coast (TAITA-EC) to strengthen a shared trans-Pacific industry network. A new chapter, TAITA-Arizona, is taking shape in Arizona.',
       navTeam: 'Team',
       leadershipTitle: 'Leadership Team',
-      teamPresidents: '1 President',
-      teamVicePresidents: '2 Vice Presidents',
-      teamSecretaries: '1 Secretary-General',
-      teamTreasurers: '1 Treasurer',
+      vicePresidentRole: "Vice President",
+      jackName: "Yen-Ting “Jack” Lai, PhD",
+      jackBio: "Jack Lai is the founder of N-MER LLC, where he works as a consultant. He earned his PhD in bioengineering at UCLA. He led research projects at the NIH Vaccine Research Center before joining Moderna, where he served as an associate director and led a team that used structural biology to develop vaccines.",
       presidentRole: 'President',
       presidentName: 'Iris Yang',
       presidentBio: "Since 2012, Iris Yang has taught mathematics, statistics, and information systems at California State University, Los Angeles. Her courses include information security and risk management. She earned a Master of Liberal Arts in Data Science from Harvard University and is pursuing a Doctor of Technology degree at Purdue University. She is also the founder of Traustia. Her professional interests include how organizations in healthcare and other industries adopt AI and manage the cybersecurity and operational risks that come with it.",
