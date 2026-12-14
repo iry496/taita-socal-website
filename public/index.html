@@ -239,11 +239,15 @@
   .fact .v{margin-top:6px;font-weight:700;font-size:15px;color:var(--ink)}
 
   .leadership{padding-top:0}
-  .leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .leadership-grid{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
   .leadership p{margin-top:14px;color:var(--muted);font-size:1rem}
   .officer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:16px 0 0;list-style:none}
   .officer-list li{border-top:1px solid var(--line);padding-top:6px;color:var(--ink-soft)}
   .officer{border-inline-start:3px solid var(--green);padding-inline-start:24px}
+  .officer{scroll-margin-top:80px}
+  .officer details{margin-top:16px;padding:10px 0;border-block:1px solid var(--line)}
+  .officer summary{color:var(--green-deep);font-weight:600;cursor:pointer}
+  .officer summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
   .officer-role{font-size:.9rem;font-weight:700;color:var(--green-deep)}
   .officer h3{margin:3px 0;font-size:1.45rem}
   .officer a{display:inline-block;margin-top:12px;color:var(--green-deep);text-decoration:underline;text-underline-offset:3px}
@@ -567,10 +571,19 @@
         <li data-i18n="teamTreasurers">財務長 1 位</li>
       </ul>
     </div>
-    <article class="officer">
+    <article class="officer" id="president">
       <div class="officer-role" data-i18n="presidentRole">會長</div>
       <h3 data-i18n="presidentName">張雅軒 Iris Yang</h3>
-      <p data-i18n="presidentBio">張雅軒在洛杉磯加州州立大學教授數學與資訊系統。她關注台灣與南加州的大學和企業如何透過學術交流與技術合作建立長期夥伴關係。</p>
+      <p data-i18n="presidentBio">張雅軒自 2012 年起任教於加州州立大學洛杉磯分校，教授數學、統計與資訊系統，課程涵蓋資訊安全與風險管理。她擁有哈佛大學資料科學碩士學位，目前在普渡大學攻讀科技博士。她也是 Traustia 創辦人，關注醫療及其他產業如何運用人工智慧，並在導入新技術時管理資料安全與營運風險。</p>
+      <details>
+        <summary data-i18n="presidentDetails">交流計畫與研究發表</summary>
+        <p data-i18n="presidentProgram">2026 年夏天，張雅軒擔任「醫工量子：UCLA 菁英計畫」學術顧問，統籌為期 60 天的課程與交流活動，負責邀請講者、安排機構參訪及指導學生專題。計畫由亞洲大學主辦，TAITA SoCal 參與合作，以加州大學洛杉磯分校（UCLA）為教學基地。她指導九位來自台灣的學生，將生醫工程、量子科學與人工智慧領域的問題發展為研究提案。</p>
+        <p data-i18n="presidentVisits">她親自帶隊參訪加州理工學院（Caltech）、南加州大學（USC）、加州大學聖地牙哥分校（UC San Diego）、希望之城（City of Hope）及生技公司 BioLegend。計畫期間，她與駐洛杉磯台北經濟文化辦事處科技組及教育組密切合作。為了讓學生了解南加州的地方治理與產業環境，她也邀請托倫斯市前市長 George K. Chen 為學生演講，並安排洛杉磯工商參訪。</p>
+        <p data-i18n="presidentMentoring">暑期計畫結束後，張雅軒持續指導學員。2026 年 10 月，她帶領學員赴麻省理工學院參加 IEEE 大學生研究技術研討會（MIT URTC）。她指導的學生團隊獲選進行口頭發表，比較兩種腦磁圖技術在輕度創傷性腦損傷研究中的應用證據。11 月，她也帶領學員參加美國國家衛生研究院（NIH）旗下國家癌症研究所（NCI）的第四屆資料共享研討會，並在會中以海報發表她運用共享資料評估乳癌治療反應預測模型的研究。</p>
+        <p data-i18n="presidentResearch">同年 12 月，她代表一個由台灣、美國與法國研究人員組成的團隊，在加州拉荷雅索爾克研究所（Salk Institute）舉行的 Nature Conference「RNA at the Bench and Bedside V」發表研究海報。這項合作源自 TAITA SoCal 協調的一場學術交流會議。她與國立中興大學、國立陽明交通大學、國立臺灣大學、哈佛大學延伸教育學院、布蘭戴斯大學、芝加哥大學及巴黎西岱大學 Imagine 研究所等機構的夥伴，共同研究基因註解更新對乳癌分類模型的影響。團隊發現，即使腫瘤樣本與模型都相同，基因註解的版本仍可能改變分類結果。</p>
+        <a href="https://taiwan-ucla-medquantum.github.io/program.html" data-i18n="presidentProgramLink">UCLA 菁英計畫介紹</a>
+      </details>
+      <p data-i18n="presidentVision">身為 TAITA SoCal 會長，張雅軒希望串聯台灣與南加州的大學，以及兩地的科技、生醫與製造業夥伴。她期待協會能協助有意拓展市場的企業找到在地夥伴，也讓研究人員與工程師從企業在產品開發或製程上遇到的問題出發，共同設計試驗、驗證可行的解法。她尤其希望兩地學生能從計畫初期就加入團隊，在學界與業界導師的指導下參與研究、提出建議，並把成果帶回最初提出問題的企業，作為下一步改進的依據。</p>
       <a href="mailto:president@taitasocal.org">president@taitasocal.org</a>
     </article>
   </div>
@@ -790,7 +803,14 @@
       teamTreasurers: '財務長 1 位',
       presidentRole: '會長',
       presidentName: '張雅軒 Iris Yang',
-      presidentBio: '張雅軒在洛杉磯加州州立大學教授數學與資訊系統。她關注台灣與南加州的大學和企業如何透過學術交流與技術合作建立長期夥伴關係。',
+      presidentBio: "張雅軒自 2012 年起任教於加州州立大學洛杉磯分校，教授數學、統計與資訊系統，課程涵蓋資訊安全與風險管理。她擁有哈佛大學資料科學碩士學位，目前在普渡大學攻讀科技博士。她也是 Traustia 創辦人，關注醫療及其他產業如何運用人工智慧，並在導入新技術時管理資料安全與營運風險。",
+      presidentProgram: "2026 年夏天，張雅軒擔任「醫工量子：UCLA 菁英計畫」學術顧問，統籌為期 60 天的課程與交流活動，負責邀請講者、安排機構參訪及指導學生專題。計畫由亞洲大學主辦，TAITA SoCal 參與合作，以加州大學洛杉磯分校（UCLA）為教學基地。她指導九位來自台灣的學生，將生醫工程、量子科學與人工智慧領域的問題發展為研究提案。",
+      presidentVisits: "她親自帶隊參訪加州理工學院（Caltech）、南加州大學（USC）、加州大學聖地牙哥分校（UC San Diego）、希望之城（City of Hope）及生技公司 BioLegend。計畫期間，她與駐洛杉磯台北經濟文化辦事處科技組及教育組密切合作。為了讓學生了解南加州的地方治理與產業環境，她也邀請托倫斯市前市長 George K. Chen 為學生演講，並安排洛杉磯工商參訪。",
+      presidentMentoring: "暑期計畫結束後，張雅軒持續指導學員。2026 年 10 月，她帶領學員赴麻省理工學院參加 IEEE 大學生研究技術研討會（MIT URTC）。她指導的學生團隊獲選進行口頭發表，比較兩種腦磁圖技術在輕度創傷性腦損傷研究中的應用證據。11 月，她也帶領學員參加美國國家衛生研究院（NIH）旗下國家癌症研究所（NCI）的第四屆資料共享研討會，並在會中以海報發表她運用共享資料評估乳癌治療反應預測模型的研究。",
+      presidentResearch: "同年 12 月，她代表一個由台灣、美國與法國研究人員組成的團隊，在加州拉荷雅索爾克研究所（Salk Institute）舉行的 Nature Conference「RNA at the Bench and Bedside V」發表研究海報。這項合作源自 TAITA SoCal 協調的一場學術交流會議。她與國立中興大學、國立陽明交通大學、國立臺灣大學、哈佛大學延伸教育學院、布蘭戴斯大學、芝加哥大學及巴黎西岱大學 Imagine 研究所等機構的夥伴，共同研究基因註解更新對乳癌分類模型的影響。團隊發現，即使腫瘤樣本與模型都相同，基因註解的版本仍可能改變分類結果。",
+      presidentVision: "身為 TAITA SoCal 會長，張雅軒希望串聯台灣與南加州的大學，以及兩地的科技、生醫與製造業夥伴。她期待協會能協助有意拓展市場的企業找到在地夥伴，也讓研究人員與工程師從企業在產品開發或製程上遇到的問題出發，共同設計試驗、驗證可行的解法。她尤其希望兩地學生能從計畫初期就加入團隊，在學界與業界導師的指導下參與研究、提出建議，並把成果帶回最初提出問題的企業，作為下一步改進的依據。",
+      presidentDetails: "交流計畫與研究發表",
+      presidentProgramLink: "UCLA 菁英計畫介紹",
       missionTitle: '我們的宗旨',
       missionIndustry: '<strong>產業交流與科技合作</strong><br>促進台灣與南加州在產業、科學與科技領域的交流與合作。',
       missionBusiness: '<strong>商務合作與市場拓展</strong><br>協助兩地企業、創業者與投資人拓展市場、探索投資機會並建立合作關係。',
@@ -845,7 +865,14 @@
       teamTreasurers: '1 Treasurer',
       presidentRole: 'President',
       presidentName: 'Iris Yang',
-      presidentBio: 'Iris Yang teaches mathematics and information systems at California State University, Los Angeles. Her interests include connecting universities and businesses in Taiwan and Southern California through academic exchanges and technology partnerships.',
+      presidentBio: "Since 2012, Iris Yang has taught mathematics, statistics, and information systems at California State University, Los Angeles. Her courses include information security and risk management. She earned a Master of Liberal Arts in Data Science from Harvard University and is pursuing a Doctor of Technology degree at Purdue University. She is also the founder of Traustia. Her professional interests include how organizations in healthcare and other industries adopt AI and manage the cybersecurity and operational risks that come with it.",
+      presidentProgram: "In summer 2026, Iris served as academic advisor and coordinated the 60-day UCLA Biomedical Engineering × Quantum Science Elite Program. She planned the curriculum, invited speakers, organized site visits, and supervised student projects. Organized by Asia University in partnership with TAITA SoCal and hosted at UCLA, the program brought nine students from Taiwan to Southern California. Iris guided them in developing research proposals in biomedical engineering, quantum science, and AI.",
+      presidentVisits: "Iris led student visits to Caltech, the University of Southern California, UC San Diego, City of Hope, and the biotechnology company BioLegend. Throughout the program, she worked closely with the Science and Technology Division and the Education Division of the Taipei Economic and Cultural Office in Los Angeles. To introduce students to local government and industry, she invited George K. Chen, former mayor of Torrance, to speak to the group and arranged a visit with members of the Los Angeles business community.",
+      presidentMentoring: "Iris continued mentoring participants after the summer program. In October 2026, she took students to the IEEE Undergraduate Research Technology Conference at MIT, where the team she mentored was selected for an oral presentation comparing the evidence for two brain-imaging technologies in mild traumatic brain injury research. In November, she also brought students to the Fourth Annual Data Sharing Symposium hosted by the National Cancer Institute (NCI), part of the U.S. National Institutes of Health (NIH). There, she presented a poster on using shared data to evaluate models that predict response to breast cancer treatment.",
+      presidentResearch: "In December, Iris presented a research poster on behalf of a team from Taiwan, the United States, and France at RNA at the Bench and Bedside V, a Nature Conference held at the Salk Institute in La Jolla, California. The collaboration grew out of a scientific meeting coordinated by TAITA SoCal. Her co-authors included researchers from National Chung Hsing University, National Yang Ming Chiao Tung University, National Taiwan University, Harvard Extension School, Brandeis University, the University of Chicago, and Institut Imagine at Université Paris Cité. The team showed that updating gene annotations could change how a model classified breast cancer samples, even when the samples and the model stayed the same.",
+      presidentVision: "As president of TAITA SoCal, Iris aims to connect universities in Taiwan and Southern California with partners in technology, biomedicine, and manufacturing. She wants the association to help companies entering a new market find local partners and to bring researchers and engineers together to test solutions to problems companies encounter in product development or manufacturing. She wants students on both sides of the Pacific to take part from the outset. Working with faculty and industry mentors, they can help design the study and bring their findings back to the company with recommendations for what to try next.",
+      presidentDetails: "Exchange programs and research presentations",
+      presidentProgramLink: "UCLA program overview",
       missionTitle: 'Our Mission',
       missionIndustry: '<strong>Industry Networking &amp; Technology Collaboration</strong><br>Foster exchange and collaboration between Taiwan and Southern California in industry, science, and technology.',
       missionBusiness: '<strong>Business Partnerships &amp; Market Development</strong><br>Help businesses, entrepreneurs, and investors on both sides reach new markets, explore investment opportunities, and build partnerships.',
